@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MANOJ | PERSONAL PORTFOLIO</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #1e293b;
+}
+
+.logo {
+    color: rgba(249, 245, 245, 0.95);
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 30px;
+}
+
+.home h1 {
+    font-size: 45px;
+}
+
+.home span {
+    color: #05d4f4e5;
+}
+
+.home p {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.home img {
+    
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 10%;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    background: #1e293b;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 8%;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h3 class="logo">MANOJ PORTFOLIO</h3>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h1>Hello, I'm <span>MANOJ</span></h1>
+        <h2>Electronics & Communication Engineer</h2>
+        <p>
+            Welcome to my personal portfolio website.
+            I am passionate about technology,
+            electronics, and learning new skills.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <img src="image.jpeg" alt="Manoj Profile Photo">
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            My name is Manoj. I completed my
+            Bachelor of Engineering in Electronics
+            and Communication Engineering.
+            I am interested in developing my
+            technical knowledge and professional skills.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>Bachelor of Engineering (BE)</h3>
+        <p>Electronics and Communication Engineering, in government engineering college raichur</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card">
+        <p>HTML and CSS</p>
+        <p>Programming and Problem Solving</p>
+        <p>Electronics and Communication</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A responsive personal portfolio
+            developed using HTML and CSS.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Name: MANOJ</p>
+        <p>Phone: <a href="tel:6361666750" style="color:#38bdf8;">6361666750</a></p>
+        <p>Email:
+            <a href="mailto:manup3907@gmail.com"
+               style="color:#38bdf8;">
+                manup3907@gmail.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MANOJ | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
